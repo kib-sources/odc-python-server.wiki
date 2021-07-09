@@ -18,6 +18,28 @@ Welcome to the odc-python-server wiki!
 1. убрать sok, sok_signiture, добавить wid. Сам sok получать по wid из хранилища. 
 1. /receive-banknote должен вернуть ПОЛНЫЙ блокчейн в поле `block`
 1. выпилить .idea из проекта, добавить в .gitignore
+1. поправить шапку всех файлов (см. пример внизу)
+
+
+## Шапка
+
+```python
+"""
+example.py
+
+TODO описание модуля
+
+created by pavelmstu in 7/9/21
+Проект odc-python-server
+"""
+
+__author__ = 'pavelmstu'
+__maintainer__ = 'pavelmstu'
+__credits__ = ['pavelmstu', ]
+__copyright__ = "kib.su, 2021"
+__status__ = 'Development'
+__version__ = '20210709'
+```
 
 
 ## Замена тупого алгоритма выделения банкнот на удобный тупой алгоритм
