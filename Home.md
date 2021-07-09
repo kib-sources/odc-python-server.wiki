@@ -17,7 +17,7 @@ Welcome to the odc-python-server wiki!
 1. добавить `time` в рассчёт `wallet_signature`
 1. убрать sok, sok_signiture, добавить wid. Сам sok получать по wid из хранилища. 
 1. /receive-banknote должен вернуть ПОЛНЫЙ блокчейн в поле `block`
-1. 
+1. выпилить .idea из проекта, добавить в .gitignore
 
 
 ## Замена тупого алгоритма выделения банкнот на удобный тупой алгоритм
